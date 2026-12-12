@@ -1,0 +1,11 @@
+{
+  "appId": "tr.tubitak.uyanik.app",
+  "appName": "Uyanık",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
